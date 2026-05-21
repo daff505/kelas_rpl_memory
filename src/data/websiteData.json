@@ -1,0 +1,219 @@
+{
+  "hero": {
+    "title1": "RPL Memory of XII",
+    "title2": "Class of 2026",
+    "subtitle": "Selamat Datang Di Website Kenangan XII RPL"
+  },
+  "teacher": {
+    "image": "/images/bu_ratna_hd.webp",
+    "name": "RATNA SUGIH MARTINI",
+    "role": "WALI KELAS XII RPL",
+    "quotes": "Jangan biarkan lelah menghentikan langkahmu. Dengan niat yang kuat dan usaha sungguh-sungguh, setiap kesulitan pasti ada kemudahan. Maka, teruslah berjuang dan bermimpi, jadikan generasi yang membanggakan, kedua orang tuamu, sekolahmu, dan bangsamu...",
+    "best": "BEST TEACHER",
+    "tag": "OUT TEACHER"
+  },
+  "students": [
+    {
+      "id": 1,
+      "name": "ABIE BUSRATUL MUKMIN",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/01_ABIE BUSRATUL MUKMIN.webp",
+      "quote": "Work hard in silence, let success be your noise."
+    },
+    {
+      "id": 2,
+      "name": "AHNAF SYAUQI RAMADHAN",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/02_AHNAF SYAUQI RAMADHAN.webp",
+      "quote": "Jangan menyerah, hari ini sulit, besok akan lebih sulit, tapi lusa akan indah."
+    },
+    {
+      "id": 3,
+      "name": "ALFINO",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/03_ALFINO.webp",
+      "quote": "The only limit to our realization of tomorrow will be our doubts of today."
+    },
+    {
+      "id": 4,
+      "name": "ALIF FIRDAUS ALDEARCY",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/04_ALIF FIRDAUS ALDEARCY.webp",
+      "quote": "Masa depanmu ditentukan oleh apa yang kamu lakukan hari ini, bukan besok."
+    },
+    {
+      "id": 5,
+      "name": "ARKAN CALANDRA ALWANDI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/05_ARKAN CALANDRA ALWANDI.webp",
+      "quote": "Believe you can and you're halfway there."
+    },
+    {
+      "id": 6,
+      "name": "DAFFA HAFIZH FIRDAUS",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/06_DAFFA HAFIZH FIRDAUS.webp",
+      "quote": "Pendidikan adalah senjata paling mematikan di dunia."
+    },
+    {
+      "id": 7,
+      "name": "DANISH ADRIAN WIBOWO",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/07_DANISH ADRIAN WIBOWO.webp",
+      "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts."
+    },
+    {
+      "id": 8,
+      "name": "FAHRI AHMAD ANWAR",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/08_FAHRI AHMAD ANWAR.webp",
+      "quote": "Jangan menunggu kesempatan, ciptakanlah!"
+    },
+    {
+      "id": 9,
+      "name": "FATIH THARIQ AFRIANDY",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/09_FATHI THARIQ AFRIANDY.webp",
+      "quote": "Your time is limited, so don't waste it living someone else's life."
+    },
+    {
+      "id": 10,
+      "name": "GHOBAB IN RHOMA",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/10_GHOBAB IN RHOMA.webp",
+      "quote": "Hargai proses, hasil tidak akan mengkhianati usaha."
+    },
+    {
+      "id": 11,
+      "name": "IJAZ RAIHAN",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/11_IJAZ RAIHAN.webp",
+      "quote": "Dream big, work hard, stay focused."
+    },
+    {
+      "id": 12,
+      "name": "ISABEL SIERRA ANGELICA",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/12_ISABEL SIERRA ANGELICA.webp",
+      "quote": "Kesuksesan berawal dari keputusan untuk mencoba."
+    },
+    {
+      "id": 13,
+      "name": "MUHAMAD FAREL RAMADHAN",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/13_MUHAMAD FAREL RAMADHAN.webp",
+      "quote": "Everything you've ever wanted is on the other side of fear."
+    },
+    {
+      "id": 14,
+      "name": "MUHAMAD RAIHAN SOFYANI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/14_MUHAMAD RAIHAN SOFIYANI.webp",
+      "quote": "Jadilah versi terbaik dari dirimu sendiri."
+    },
+    {
+      "id": 15,
+      "name": "MUHAMAD REINALDI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/15_MUHAMAD REINALDI.webp",
+      "quote": "It does not matter how slowly you go as long as you do not stop."
+    },
+    {
+      "id": 16,
+      "name": "MUHAMMAD ABI YAZID",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/16_MUHAMMAD ABI YAZID.webp",
+      "quote": "Fokus pada tujuan, bukan hambatan."
+    },
+    {
+      "id": 17,
+      "name": "MUHAMMAD ALFAN QISWINI WIJAYA",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/17_MUHAMMAD ALFAN QISWINI WIJAYA.webp",
+      "quote": "The best way to predict the future is to create it."
+    },
+    {
+      "id": 18,
+      "name": "MUHAMMAD KENZO RIZALDI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/18_MUHAMMAD KENZO RIZALDI.webp",
+      "quote": "Jangan biarkan hari kemarin merenggut terlalu banyak hari ini."
+    },
+    {
+      "id": 19,
+      "name": "MUHAMMAD MAULIDAN RIZIQH",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/19_MUHAMMAD MAULIDAN RIZIQH.webp",
+      "quote": "Hard work beats talent when talent doesn't work hard."
+    },
+    {
+      "id": 20,
+      "name": "MUHAMMAD SHOLAHUDIN ISMAIL",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/20_MUHAMMAD SHOLAHUDIN ISMAIL.webp",
+      "quote": "Setiap langkah kecil membawamu lebih dekat ke impianmu."
+    },
+    {
+      "id": 21,
+      "name": "MUNALULA TAHQIQ MUSYAFFA",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/21_MUNALULA TAHQIQ MUSYAFFA.webp",
+      "quote": "Do something today that your future self will thank you for."
+    },
+    {
+      "id": 22,
+      "name": "RAFAEL CHAESAR HAJI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/22_RAFAEL CHAESAR HAJI.webp",
+      "quote": "Tetap rendah hati, tetap semangat belajar."
+    },
+    {
+      "id": 23,
+      "name": "SATRIA JASIR HAZIM",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/23_SATRIA JASIR HAZIM.webp",
+      "quote": "Failure is simply the opportunity to begin again, this time more intelligently."
+    },
+    {
+      "id": 24,
+      "name": "TEGAR KURNIAWAN",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/24_TEGAR KURNIAWAN.webp",
+      "quote": "Jangan takut gagal, takutlah jika tidak pernah mencoba."
+    },
+    {
+      "id": 25,
+      "name": "VAREN ABIYU ADHYTHYO",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/25_VAREN ABIYU ADHYTHYO.webp",
+      "quote": "Success is walking from failure to failure with no loss of enthusiasm."
+    },
+    {
+      "id": 26,
+      "name": "WITA LESTARI",
+      "role": "XII RPL STUDENT",
+      "image": "/images/students/26_WITA LESTARI.webp",
+      "quote": "Masa depan cerah menanti mereka yang pantang menyerah."
+    }
+  ],
+  "moments": [
+    "/images/memory_1.webp",
+    "/images/memory_2.webp",
+    "/images/memory_3.webp",
+    "/images/memory_4.webp",
+    "/images/memory_5.webp",
+    "/images/memory_6.webp",
+    "/images/memory_7.webp",
+    "/images/memory_8.webp",
+    "/images/memory_9.webp",
+    "/images/memory_10.webp",
+    "/images/foto1.webp",
+    "/images/foto2.webp",
+    "/images/foto3.webp",
+    "/images/foto4.webp",
+    "/images/whatsapp_moment.webp",
+    "/images/memory_11.webp",
+    "/images/memory_12.webp",
+    "/images/memory_13.webp"
+  ]
+}

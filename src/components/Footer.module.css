@@ -1,0 +1,47 @@
+.footer {
+  padding: 4rem 0 2rem;
+  background-color: #f4f4f6;
+  text-align: center;
+}
+
+.instagramSection {
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #111;
+}
+
+.igLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #111;
+  transition: color 0.3s;
+}
+
+.igLink:hover {
+  color: #e4405f; /* Instagram brand color */
+}
+
+.copyright {
+  border-top: 1px solid #ddd;
+  padding-top: 2rem;
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 600;
+}
+
+.school {
+  margin-top: 0.5rem;
+  letter-spacing: 1px;
+}

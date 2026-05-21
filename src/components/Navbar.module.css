@@ -1,0 +1,124 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 0;
+  z-index: 100;
+  transition: all 0.4s ease-in-out;
+  background-color: transparent;
+  animation: slideDownEntrance 1s ease-out 0.2s backwards;
+}
+
+.scrolled {
+  background-color: var(--light);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  position: relative; /* Added to allow absolute positioning of navLinks */
+}
+
+.logo {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: var(--dark);
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 3rem;
+  /* Centering on desktop */
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navLinks li a {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  color: var(--dark);
+  transition: color 0.3s;
+}
+
+.scrolled .navLinks li a,
+.scrolled .logo {
+  color: #333;
+}
+
+.navLinks li a:hover {
+  color: var(--accent);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 2rem;
+  height: 2rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 10;
+}
+
+.bar {
+  width: 2rem;
+  height: 0.25rem;
+  background: var(--dark);
+  border-radius: 10px;
+  transition: all 0.3s linear;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 0;
+    background-color: var(--light); /* Always solid on mobile for better menu contrast */
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navLinks {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--light);
+    padding: 2rem 0;
+    gap: 2rem;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+    border-top: 1px solid #eee;
+    transform: none; /* Reset transform from desktop centering */
+  }
+
+  .navLinksOpen {
+    display: flex;
+  }
+
+  .navLinks li {
+    text-align: center;
+  }
+
+  /* Hamburger Animation */
+  .bar1 { transform: rotate(45deg) translate(5px, 5px); }
+  .bar2 { opacity: 0; }
+  .bar3 { transform: rotate(-45deg) translate(7px, -7px); }
+}

@@ -1,0 +1,130 @@
+.heroSection {
+  position: relative;
+  width: 100vw;
+  min-height: 110vh; /* Diperluas agar foto lebih lega ke bawah */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: hidden;
+  background-color: #87ceeb;
+}
+
+/* We will implement background image by providing an inline style or default class if needed */
+.heroBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/hero.jpeg');
+  background-size: cover;
+  background-position: center bottom;
+  z-index: 1;
+  animation: fadeBgEntrance 1.5s ease-out forwards;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.2) 30%, rgba(0,0,0,0.4) 100%);
+  animation: fadeBgEntrance 1.5s ease-out forwards;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: 20vh; /* Teks dinaikkan ke atas agar wajah/badan di bagian bawah foto lebih terlihat */
+}
+
+.heroContent h2 {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--light);
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  margin-bottom: 0.5rem;
+  animation: slideUpEntrance 1s ease-out 0.6s backwards;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--light);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  animation: slideUpEntrance 1s ease-out 0.9s backwards;
+}
+
+.marqueeContainer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  z-index: 2;
+  background: white;
+  overflow: hidden;
+  animation: slideUpEntrance 1s ease-out 1.2s backwards;
+}
+
+.marqueeRow {
+  display: flex;
+  white-space: nowrap;
+  padding: 0.5rem 0;
+}
+
+.marqueeRow:hover .marqueeContent {
+  animation-play-state: paused;
+}
+
+.marqueeContent {
+  display: flex;
+  width: fit-content;
+  animation: marqueeRight 40s linear infinite;
+}
+
+.marqueePart {
+  display: flex;
+  gap: 3rem;
+  padding-right: 3rem; /* Menjaga jarak yang sama antar part agar looping tidak patah */
+}
+
+.marqueePart span {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    width: 100%;
+    min-height: 100vh;
+  }
+  .heroContent h2 {
+    font-size: 2.2rem;
+  }
+  .subtitle {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  .marqueePart span {
+    font-size: 1.2rem;
+  }
+  .marqueePart {
+    gap: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}

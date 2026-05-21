@@ -1,0 +1,10 @@
+.interactiveName {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #111;
+  cursor: pointer;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  margin-top: 0.2rem;
+}

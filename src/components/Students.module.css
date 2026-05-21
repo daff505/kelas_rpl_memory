@@ -1,0 +1,324 @@
+.studentsSection {
+  padding: 5rem 0;
+  background-color: #ffffff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.titleInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.tag {
+  color: #2b5cff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #7e22ce; /* Purple color */
+  margin-top: 0.5rem;
+}
+
+.searchBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  padding: 0.8rem 1.2rem;
+  border-radius: 4px;
+  width: 300px;
+}
+
+.searchBox input {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.searchBox svg {
+  color: #888;
+  margin-left: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.cardContainer {
+  background-color: transparent;
+  width: 100%;
+  perspective: 1500px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.cardContainer:hover {
+  transform: translateY(-5px);
+}
+
+.flipCardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+}
+
+.cardContainer:hover .flipCardInner {
+  transform: rotateY(180deg);
+  box-shadow: 0 20px 40px rgba(126, 34, 206, 0.15);
+}
+
+.flipCardFront {
+  position: relative;
+  width: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  background-color: #ffffff; /* Putih bersih */
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Kembali ke hidden untuk tampilan clean */
+}
+
+.flipCardBack {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  background-color: #7B4030; /* Gunakan cokelat kemerahan untuk bagian belakang */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.flipCardBack {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  color: #ffffff;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 1;
+  background-color: #1e1b4b;
+}
+
+/* Foto belakang kartu sebagai background */
+.flipCardBack .backPhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  z-index: 0;
+  filter: saturate(0.7) brightness(0.4);
+}
+
+/* Overlay gradient agar teks tetap jelas */
+.flipCardBack::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(59, 7, 100, 0.5) 0%,
+    rgba(107, 33, 168, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.flipCardBack .quoteWrapper {
+  position: relative;
+  z-index: 2; /* Di atas overlay */
+}
+
+.imageWrapper {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background-color: #7B4030; /* Cokelat kemerahan sesuai instruksi */
+  overflow: hidden;
+  position: relative;
+}
+
+/* Span wrapper yang dibuat Next.js Image */
+.imageWrapper > span {
+  position: absolute !important;
+  inset: 0 !important;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  filter: sepia(0.8) contrast(1.1) brightness(0.9); /* Efek vintage sesuai referensi */
+  transition: all 0.6s ease;
+}
+
+.cardContainer:hover .imageWrapper img {
+  filter: sepia(0) contrast(1) brightness(1);
+  transform: scale(1.05);
+}
+
+.details {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  background: #ffffff; /* Kembali ke putih sesuai instruksi terbaru */
+  border-top: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Memastikan nama kembali gelap */
+.details :global(.interactive-name) {
+  text-transform: uppercase;
+  font-weight: 800 !important;
+  letter-spacing: 0.5px;
+  color: #111 !important;
+}
+
+.role {
+  padding: 0.4rem 1.2rem;
+  background-color: #eff6ff; /* Kembali ke biru muda */
+  color: #2563eb; /* Kembali ke teks biru */
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  border-radius: 100px;
+  letter-spacing: 0.5px;
+  border: 1px solid #dbeafe;
+}
+
+/* Quote Back Side Styles */
+.quoteWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.quoteIcon {
+  width: 35px;
+  height: 35px;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.quoteText {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  font-style: italic;
+  font-family: 'Outfit', sans-serif;
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+.backFooter {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+}
+
+.backName {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.noResults {
+  grid-column: 1 / -1;
+  padding: 3rem;
+  text-align: center;
+  font-weight: 700;
+  color: #888;
+  border: 2px dashed #eee;
+}
+
+.footerContainer {
+  margin-top: 5rem;
+  text-align: center;
+}
+
+.interactiveTag {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #111;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.interactiveNamesList {
+  position: relative;
+  min-height: 500px; /* Ruang agar teks bisa jatuh dan di-drag */
+  font-size: 0.9rem;
+  color: #000;
+  line-height: 2;
+  font-weight: 700;
+  padding: 2rem;
+  border: 1px solid #eee;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden; /* Mencegah nama keluar dari batas box */
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .searchBox {
+    width: 100%;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .interactiveNamesList {
+    min-height: 400px;
+    padding: 1rem;
+  }
+}
